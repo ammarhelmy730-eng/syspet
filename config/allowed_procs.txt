@@ -1,0 +1,13 @@
+systemd
+init
+bash
+sh
+busybox
+nginx
+code
+chrome
+firefox
+node
+dockerd
+containerd
+yes

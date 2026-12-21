@@ -1,0 +1,13 @@
+{
+  "ts": 1797887288,
+  "pet": "Simba",
+  "mood": "happy",
+  "reason": "",
+  "cpu": 0,
+  "load1": 0.05,
+  "mem": 4,
+  "disk_free": 99,
+  "temp": "NA",
+  "zombies": 0,
+  "conns": 3
+}

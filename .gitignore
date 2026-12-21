@@ -1,0 +1,7 @@
+logs/
+web/data/
+config/fake_temp
+*.bak
+*.bak-*
+*.testbak
+*.menubak

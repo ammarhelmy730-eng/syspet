@@ -1,0 +1,13 @@
+{
+  "ts": 1797886675,
+  "pet": "Simba",
+  "mood": "feverish",
+  "reason": "temperature 90.0C",
+  "cpu": 0,
+  "load1": 0.48,
+  "mem": 4,
+  "disk_free": 99,
+  "temp": "90.0",
+  "zombies": 0,
+  "conns": 3
+}

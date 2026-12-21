@@ -1,0 +1,13 @@
+{
+  "ts": 1797886716,
+  "pet": "Simba",
+  "mood": "tired",
+  "reason": "cpu 59%",
+  "cpu": 59,
+  "load1": 1.91,
+  "mem": 4,
+  "disk_free": 99,
+  "temp": "NA",
+  "zombies": 0,
+  "conns": 3
+}

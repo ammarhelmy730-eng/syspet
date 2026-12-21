@@ -1,0 +1,13 @@
+{
+  "ts": 1797887291,
+  "pet": "Simba",
+  "mood": "scared",
+  "reason": "file_changed: /home/hp/syspet/guard/watched/secret.conf",
+  "cpu": 0,
+  "load1": 0.05,
+  "mem": 4,
+  "disk_free": 99,
+  "temp": "NA",
+  "zombies": 0,
+  "conns": 3
+}

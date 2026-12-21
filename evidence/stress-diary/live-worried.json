@@ -1,0 +1,6 @@
+{
+  "ts": 1797886747,
+  "trouble": "yes",
+  "reason": "cpu trending to 294% in 30 min",
+  "horizon_min": 30
+}

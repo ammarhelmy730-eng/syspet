@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SysPet — Simba the lion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand"><span class="brand-mark">🦁</span> SysPet</div>
+  <div class="topbar-right">
+    <div class="clock" id="clock">--:--:--</div>
+    <div class="uptime" id="uptime">watching 0s</div>
+    <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">🌙</button>
+  </div>
+</div>
+
+<header class="site-h">
+  <h1>Simba <span class="roar">🦁</span> the lion</h1>
+  <p class="sub">your operating system has feelings too</p>
+</header>
+
+<section class="hero card" id="hero" data-mood="happy">
+  <div class="lion-wrap">
+    <div class="glow" id="glow"></div>
+    <div class="ring" id="ring"></div>
+    <div id="lion-canvas" class="lion-canvas"></div>
+  </div>
+  <div class="hero-side">
+    <span id="badge" class="badge happy">happy</span>
+    <p id="say" class="say">Waiting for the first reading…</p>
+    <div class="mode-pill" id="mode-pill"><span class="dot"></span>LIVE</div>
+  </div>
+</section>
+
+<section class="grid-2">
+  <div class="card senses-card">
+    <div class="card-head">
+      <h2>Senses</h2>
+      <span class="ts" id="ts">—</span>
+    </div>
+
+    <div class="metric">
+      <div class="m-label">CPU</div>
+      <div class="m-bar"><div class="m-fill" id="cpu-bar"></div></div>
+      <div class="m-val" id="cpu">—</div>
+    </div>
+    <div class="metric">
+      <div class="m-label">Memory</div>
+      <div class="m-bar"><div class="m-fill" id="mem-bar"></div></div>
+      <div class="m-val" id="mem">—</div>
+    </div>
+    <div class="metric">
+      <div class="m-label">Disk used</div>
+      <div class="m-bar"><div class="m-fill" id="disk-bar"></div></div>
+      <div class="m-val" id="disk">—</div>
+    </div>
+
+    <div class="spark-head">
+      <span class="spark-title">CPU history</span>
+      <span class="spark-legend">
+        <i class="sl sl-line"></i>actual
+        <i class="sl sl-trend"></i>brain trend
+        <i class="sl sl-thr"></i>70% limit
+      </span>
+    </div>
+    <svg class="sparkline" id="spark" viewBox="0 0 300 72" preserveAspectRatio="none"></svg>
+
+    <div class="mini-grid">
+      <div><span class="k">Load 1m</span><span class="v" id="load">—</span></div>
+      <div><span class="k">Temp</span><span class="v" id="temp">—</span></div>
+      <div><span class="k">Zombies</span><span class="v" id="zombies">—</span></div>
+      <div><span class="k">TCP conns</span><span class="v" id="conns">—</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h2>Brain</h2>
+      <span class="ts">predicts 30 min ahead</span>
+    </div>
+    <p id="pred" class="big-say">…</p>
+    <hr>
+    <div class="card-head">
+      <h2>Guard dog</h2>
+      <span class="ts">security watchdog</span>
+    </div>
+    <p id="guard" class="big-say">…</p>
+  </div>
+</section>
+
+<section class="card demo-card">
+  <div class="card-head">
+    <h2>Simulation mode <span class="demo-tag" id="demo-tag" hidden>DEMO</span></h2>
+    <span class="ts">for the TA discussion</span>
+  </div>
+  <p class="hint">Click a mood to force Simba into it (all readings become spoofed). Click <b>Live</b> to return to real data. Keys <b>1–7</b> jump moods, <b>0</b> is Live.</p>
+  <div class="mood-buttons">
+    <button class="mood-btn live-btn active" data-m="_live"><span class="emoji">🔴</span>Live</button>
+    <button class="mood-btn" data-m="happy"><span class="emoji">😊</span>Happy</button>
+    <button class="mood-btn" data-m="tired"><span class="emoji">😴</span>Tired</button>
+    <button class="mood-btn" data-m="hungry"><span class="emoji">🍖</span>Hungry</button>
+    <button class="mood-btn" data-m="feverish"><span class="emoji">🤒</span>Feverish</button>
+    <button class="mood-btn" data-m="scared"><span class="emoji">😱</span>Scared</button>
+    <button class="mood-btn" data-m="worried"><span class="emoji">😟</span>Worried</button>
+    <button class="mood-btn" data-m="sleeping"><span class="emoji">💤</span>Sleeping</button>
+  </div>
+</section>
+
+<section class="card">
+  <h2>All seven moods — the rules</h2>
+  <p class="hint">Click any row to preview that expression.</p>
+  <ul id="legend" class="legend"></ul>
+</section>
+
+<footer>SysPet · Simba the lion · Operating Systems — Project 12</footer>
+<script src="lion.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
